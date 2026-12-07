@@ -1,0 +1,533 @@
+id_titulo,titulo,genero,ano_lancamento,duracao_min,classificacao,pais_origem,tipo_licenca,mes_adicao,visualizacoes_30d,tempo_medio_assistido_min,avaliacao_media,num_avaliacoes
+T0062,Título 62,Ação,2016,96.0,14,Brasil,Licenciado,4,122318,91,3.4,2686
+T0242,Título 242,Ficção Científica,2002,113.0,12,EUA,Original,7,37829,69,4.0,7401
+T0288,Título 288,Comédia,2023,92.0,18,Brasil,Original,12,28423,75,5.0,1487
+T0404,Título 404,Drama,2026,118.0,14,Brasil,Licenciado,5,110886,91,3.8,8561
+T0170,Título 170,ANIMAÇÃO,2020,91.0,10,EUA,Licenciado,2,61648,86,3.2,2199
+T0483,Título 483,Terror,2014,,10,EUA,Original,8,61392,46,3.1,5998
+T0011,Título 11,Comédia,2010,82.0,16,Brasil,Licenciado,2,23655,55,3.9,624
+T0303,Título 303,Ação,2001,,16,EUA,Original,3,62291,120,4.1,6932
+T0195,Título 195,Drama,2008,101.0,14,EUA,Licenciado,1,34763,69,3.7,5850
+T0304,Título 304, Ação ,2005,69.0,16,Brasil,Licenciado,6,44018,55,2.8,3560
+T0181,Título 181,Romance,2011,84.0,10,México,Original,11,86130,63,3.6,2209
+T0017,Título 17,Terror,2015,101.0,Livre,Reino Unido,Licenciado,9,33420,83,3.6,6735
+T0454,Título 454,Drama,2004,147.0,16,México,Licenciado,2,23185,84,3.9,2326
+T0088,Título 88,Ação,2008,126.0,14,México,Original,1,147966,99,4.1,6265
+T0015,Título 15,Ação,2019,123.0,10,Coreia do Sul,Original,7,127830,112,3.8,2270
+T0241,Título 241,Romance,2026,107.0,12,Japão,Licenciado,11,36584,66,2.9,413
+T0028,Título 28,Drama,2026,110.0,12,EUA,Original,10,84181,88,3.5,4611
+T0113,Título 113,Comédia,2023,92.0,Livre,Reino Unido,Original,10,43561,76,3.6,5646
+T0474,Título 474,Drama,2014,,12,Brasil,Original,5,74704,92,2.7,96
+T0038,Título 38,Ação,2003,124.0,10,Japão,Licenciado,1,35419,117,3.3,5855
+T0082,Título 82,Ação,2003,91.0,Livre,EUA,Licenciado,9,45571,58,3.0,3587
+T0186,Título 186,Documentário,2022,113.0,14,Brasil,Licenciado,1,48241,88,3.8,1584
+T0133,Título 133,Terror,2018,97.0,10,Brasil,Licenciado,8,87256,85,4.2,1995
+T0231,Título 231,Drama,2026,105.0,14,EUA,Original,8,69775,67,,7315
+T0461,Título 461,Terror,1998,97.0,10,Brasil,Licenciado,4,21346,79,3.6,733
+T0405,Título 405,Animação,1997,100.0,10,França,Original,2,36863,77,3.5,4954
+T0104,Título 104,Animação,1995,113.0,Livre,Brasil,Licenciado,11,58658,94,2.3,8586
+T0058,Título 58,Terror,2007,89.0,16,EUA,Licenciado,2,34928,52,2.4,856
+T0320,Título 320,Animação,2010,96.0,Livre,EUA,Licenciado,3,30589,82,2.8,1439
+T0252,Título 252,Romance,2020,118.0,Livre,Japão,Licenciado,12,48237,68,2.9,4345
+T0130,Título 130,Terror,2008,93.0,12,México,Original,4,79738,80,3.5,2138
+T0176,Título 176, Drama ,2003,97.0,10,Espanha,Licenciado,10,99378,72,4.0,4477
+T0453,Título 453,Documentário,2001,89.0,12,Brasil,Original,7,45001,79,3.6,3858
+T0255,Título 255,Comédia,2020,90.0,18,Brasil,Original,5,54461,70,2.9,5960
+T0431,Título 431,Animação,1997,91.0,Livre,EUA,Licenciado,3,29453,74,2.9,1322
+T0198,Título 198,ROMANCE,2001,113.0,12,Brasil,Original,9,119135,92,4.6,4096
+T0122,Título 122,Documentário,2018,116.0,16,Brasil,Licenciado,1,55432,84,4.1,5880
+T0112,Título 112,Drama,2001,136.0,14,EUA,Licenciado,12,86381,91,4.1,724
+T0510,Título 510,Drama,2014,91.0,16,EUA,Licenciado,12,46353,59,3.4,2683
+T0403,Título 403,Ficção Científica,1996,130.0,10,Brasil,Licenciado,12,30052,94,3.7,6326
+T0103,Título 103,Comédia,2016,85.0,12,Coreia do Sul,Licenciado,2,60653,69,2.1,5676
+T0212,Título 212,Terror,2004,67.0,Livre,Japão,Original,6,59817,54,3.7,7176
+T0458,Título 458,Ação,2017,99.0,Livre,EUA,Licenciado,4,98426,55,4.0,6226
+T0127,Título 127,Comédia,2000,94.0,18,Brasil,Original,2,58786,57,2.9,510
+T0294,Título 294,Drama,2007,99.0,16,Brasil,Licenciado,8,16183,83,4.7,7110
+T0063,Título 63,Terror,2016,103.0,12,Brasil,Original,1,18950,94,3.3,1063
+T0354,Título 354,Terror,2002,89.0,12,EUA,Licenciado,4,29583,67,3.3,2935
+T0131,Título 131, DRAMA ,2008,139.0,Livre,Japão,Licenciado,4,37055,88,,120
+T0373,Título 373,Comédia,2004,101.0,18,EUA,Original,10,317840,69,3.3,6090
+T0445,Título 445,Comédia,2025,89.0,12,México,Licenciado,2,53936,72,3.2,43
+T0145,Título 145,Ação,2002,129.0,14,EUA,Licenciado,7,168122,105,,4902
+T0160,Título 160,Ficção Científica,2000,104.0,12,Reino Unido,Licenciado,12,23533,72,2.3,3083
+T0387,Título 387,Documentário,2000,,12,EUA,Licenciado,2,14750,69,4.3,8020
+T0273,Título 273,Drama,2000,144.0,18,EUA,Licenciado,2,25580,120,3.9,2877
+T0202,Título 202,Animação,2022,81.0,10,Espanha,Licenciado,10,36082,50,2.7,6502
+T0263,Título 263,Comédia,2020,109.0,10,EUA,Licenciado,2,59719,73,3.8,3991
+T0503,Título 503,Animação,1996,91.0,Livre,Brasil,Licenciado,8,61104,54,3.4,7962
+T0434,Título 434,Romance,2020,86.0,10,Brasil,Original,10,83151,55,3.2,222
+T0520,Título 520,Romance,2018,99.0,12,Coreia do Sul,Original,3,49538,77,3.8,5899
+T0491,Título 491,Documentário,2026,70.0,14,EUA,Licenciado,1,31313,51,3.9,1507
+T0262,Título 262,Romance,2011,93.0,14,EUA,Licenciado,10,24374,59,3.8,6468
+T0492,Título 492,Documentário,2002,93.0,14,Brasil,Licenciado,11,45065,60,3.5,5763
+T0249,Título 249,Comédia,2022,103.0,Livre,Espanha,Original,4,35336,58,3.5,6063
+T0117,Título 117,Ficção Científica,2019,120.0,16,EUA,Licenciado,10,53438,70,5.0,5887
+T0467,Título 467,Documentário,2005,106.0,18,França,Licenciado,7,14731,59,4.2,2996
+T0074,Título 74, Comédia ,1999,89.0,Livre,Brasil,Licenciado,12,59817,83,3.5,5356
+T0371,Título 371,Ficção Científica,1996,126.0,10,Espanha,Licenciado,2,56331,90,3.1,2849
+T0244,Título 244,Ação,2011,110.0,12,EUA,Original,5,146513,71,3.0,4003
+T0299,Título 299,Ficção Científica,2019,,18,Brasil,Licenciado,7,53254,104,2.6,7355
+T0167,Título 167,Romance,2001,75.0,12,França,Licenciado,3,82197,45,2.5,8507
+T0329,Título 329,Terror,2021,100.0,14,Espanha,Original,2,52737,61,3.3,996
+T0358,Título 358,Ficção Científica,2025,92.0,12,Espanha,Licenciado,12,53917,56,2.4,5611
+T0154,Título 154,Terror,1998,62.0,16,Coreia do Sul,Licenciado,12,43102,49,2.2,166
+T0245,Título 245,Terror,2016,71.0,12,EUA,Licenciado,4,50610,46,3.6,4667
+T0402,Título 402,Animação,1997,96.0,Livre,França,Licenciado,11,47821,65,3.2,4372
+T0515,Título 515,Comédia,2025,67.0,12,Brasil,Licenciado,6,58718,56,3.2,3137
+T0158,Título 158,Documentário,2001,84.0,18,,Licenciado,8,24535,69,4.7,4100
+T0368,Título 368,Documentário,2010,94.0,10,Coreia do Sul,Original,8,22776,67,4.9,5055
+T0269,Título 269,Drama,1995,124.0,16,Brasil,Licenciado,3,20156,114,3.6,4438
+T0408,Título 408,Romance,1999,81.0,16,Brasil,Licenciado,7,98048,51,2.8,7987
+T0282,Título 282,Drama,2026,97.0,14,,Licenciado,3,10809,79,3.0,7208
+T0512,Título 512,ROMANCE,2024,95.0,16,México,Licenciado,4,53731,87,3.1,7109
+T0108,Título 108,Comédia,2026,80.0,14,Coreia do Sul,Original,1,131888,57,3.6,4716
+T0081,Título 81,Documentário,2025,81.0,16,EUA,Licenciado,1,10742,59,2.7,563
+T0493,Título 493,Documentário,2005,70.0,12,Coreia do Sul,Licenciado,7,29933,65,,331
+T0041,Título 41,Ação,2015,99.0,16,Espanha,Original,5,96941,74,3.9,7192
+T0052,Título 52,Drama,2001,120.0,10,EUA,Licenciado,1,21340,85,3.5,1633
+T0162,Título 162,Animação,2009,131.0,Livre,EUA,Original,6,79103,103,4.3,1655
+T0517,Título 517,COMÉDIA,2015,62.0,14,Brasil,Licenciado,8,149731,39,3.0,5028
+T0044,Título 44,Comédia,2006,83.0,16,EUA,Licenciado,9,88288,62,3.5,694
+T0059,Título 59,Drama,1996,136.0,18,Coreia do Sul,Licenciado,5,318835,90,3.5,7808
+T0396,Título 396,Ação,2001,132.0,Livre,EUA,Licenciado,9,82229,122,3.0,5321
+T0125,Título 125,Drama,2002,84.0,12,México,Licenciado,2,68366,59,3.1,5377
+T0419,Título 419,Drama,2004,140.0,12,EUA,Licenciado,6,76985,90,3.6,5059
+T0371,Título 371,Ficção Científica,1996,126.0,10,Espanha,Licenciado,2,56331,90,3.1,2849
+T0067,Título 67,Terror,2002,78.0,18,Coreia do Sul,Original,10,20215,53,3.3,5699
+T0346,Título 346,Ficção Científica,2001,116.0,18,EUA,Licenciado,6,39421,88,3.8,6892
+T0385,Título 385,Comédia,2003,83.0,18,Brasil,Licenciado,11,39869,73,2.2,5576
+T0046,Título 46,Ficção Científica,2012,100.0,14,EUA,Licenciado,9,38832,66,2.9,1703
+T0102,Título 102,Documentário,2001,66.0,Livre,EUA,Licenciado,1,23666,44,,1324
+T0482,Título 482,Drama,2016,,12,EUA,Licenciado,4,54216,82,3.2,1898
+T0506,Título 506,Ficção Científica,2010,121.0,12,Reino Unido,Licenciado,11,15856,88,3.3,6373
+T0350,Título 350,Drama,2019,149.0,18,EUA,Original,1,82682,112,4.9,1710
+T0016,Título 16,Comédia,2012,103.0,16,Brasil,Original,2,93860,87,4.1,4848
+T0240,Título 240,Drama,1998,135.0,Livre,EUA,Licenciado,2,16360,113,4.0,3434
+T0138,Título 138,Ação,2017,81.0,Livre,Reino Unido,Original,9,207236,65,3.4,4222
+T0228,Título 228,Terror,2023,77.0,16,EUA,Licenciado,5,46374,66,2.3,5777
+T0468,Título 468,Animação,2012,92.0,Livre,Reino Unido,Original,9,125769,70,3.1,3964
+T0068,Título 68,Comédia,2020,94.0,12,Reino Unido,Licenciado,11,37978,80,3.0,8501
+T0429,Título 429,Drama,2000,92.0,Livre,Reino Unido,Licenciado,11,36257,84,3.0,1307
+T0398,Título 398, Comédia ,1997,95.0,10,EUA,Original,10,82224,81,3.5,7792
+T0393,Título 393,Terror,2021,93.0,14,México,Licenciado,12,51858,79,3.1,2890
+T0391,Título 391,Terror,2021,126.0,12,Brasil,Licenciado,4,64913,78,,3082
+T0272,Título 272, Drama ,2024,108.0,10,Brasil,Licenciado,1,21670,96,2.6,7460
+T0367,Título 367,Ficção Científica,1998,133.0,10,Reino Unido,Licenciado,6,44327,115,2.7,3975
+T0356,Título 356,Ação,1995,107.0,16,Coreia do Sul,Licenciado,4,22556,68,,5336
+T0203,Título 203,Ação,2002,99.0,10,EUA,Original,12,216040,65,3.9,8058
+T0128,Título 128,Drama,2001,107.0,16,Coreia do Sul,Licenciado,2,40966,87,3.6,5247
+T0375,Título 375,Drama,1995,142.0,14,França,Licenciado,7,34178,135,3.6,8660
+T0295,Título 295,Romance,2014,91.0,10,EUA,Original,3,47266,57,2.8,5925
+T0486,Título 486,Ação,2009,103.0,10,Japão,Licenciado,8,76700,57,3.7,2550
+T0372,Título 372,Comédia,2015,107.0,14,Brasil,Licenciado,12,68613,91,3.4,8170
+T0156,Título 156,Documentário,2009,69.0,Livre,Espanha,Licenciado,12,22970,53,2.7,893
+T0137,Título 137,Animação,2018,62.0,10,EUA,Licenciado,6,36603,46,3.8,1242
+T0267,Título 267,COMÉDIA,2009,121.0,16,Espanha,Licenciado,4,65761,97,3.1,1645
+T0341,Título 341,Drama,2002,155.0,16,EUA,Licenciado,1,26439,96,4.3,6058
+T0135,Título 135,Terror,2011,96.0,18,Reino Unido,Licenciado,3,50775,56,,3931
+T0210,Título 210,Ação,2022,71.0,12,Brasil,Licenciado,6,31037,47,3.2,8125
+T0211,Título 211,Documentário,2012,,16,Coreia do Sul,Licenciado,3,51947,56,,6603
+T0502,Título 502,Romance,2012,72.0,10,Brasil,Licenciado,6,28577,56,3.4,4157
+T0238,Título 238,Ficção Científica,2004,147.0,Livre,EUA,Licenciado,4,28733,95,3.2,7627
+T0443,Título 443,Documentário,2017,112.0,14,EUA,Original,10,17716,67,3.8,5726
+T0084,Título 84,DRAMA,2025,128.0,14,Espanha,Licenciado,2,20281,94,2.5,2867
+T0119,Título 119,Ação,1999,109.0,14,Brasil,Licenciado,1,15817,65,3.6,6196
+T0361,Título 361,Animação,1998,98.0,Livre,Brasil,Licenciado,5,25024,61,2.4,4635
+T0171,Título 171,Comédia,2015,72.0,16,Coreia do Sul,Original,8,24002,46,4.1,2740
+T0421,Título 421,Documentário,2009,,18,Brasil,Original,3,58268,58,3.9,4666
+T0389,Título 389,Drama,2016,125.0,12,EUA,Original,10,38382,94,3.3,5503
+T0379,Título 379,COMÉDIA,1996,95.0,12,Brasil,Original,6,69966,84,2.9,5323
+T0204,Título 204,Drama,2022,155.0,12,EUA,Licenciado,9,26148,140,2.8,2026
+T0060,Título 60,Drama,2021,108.0,16,EUA,Licenciado,3,47623,88,3.2,7886
+T0234,Título 234,Terror,2021,106.0,Livre,Brasil,Licenciado,7,55080,100,3.3,3558
+T0106,Título 106,Documentário,2013,112.0,16,França,Licenciado,5,15563,80,3.4,1339
+T0280,Título 280,Romance,2010,107.0,14,Reino Unido,Licenciado,5,27328,85,3.5,3580
+T0056,Título 56,Ficção Científica,2025,118.0,14,EUA,Licenciado,5,24096,68,2.9,1919
+T0513,Título 513,Drama,2024,139.0,12,EUA,Licenciado,2,67590,99,4.0,1192
+T0169,Título 169,Comédia,2012,82.0,Livre,Brasil,Licenciado,12,37133,58,2.1,3740
+T0057,Título 57,Ação,2019,136.0,16,Reino Unido,Licenciado,10,62665,98,3.7,6701
+T0411,Título 411,Documentário,2018,74.0,16,México,Original,1,20186,50,4.0,3824
+T0190,Título 190,Comédia,1996,129.0,18,EUA,Licenciado,4,61028,82,4.0,425
+T0089,Título 89,Drama,2026,121.0,12,Reino Unido,Licenciado,10,57770,88,2.9,8913
+T0300,Título 300,Documentário,2004,84.0,12,EUA,Original,9,48028,61,4.6,8194
+T0025,Título 25,Ficção Científica,1997,137.0,14,Coreia do Sul,Original,7,142437,79,2.7,7126
+T0115,Título 115,Drama,2018,102.0,14,Brasil,Original,10,22513,70,4.2,8189
+T0140,Título 140,Drama,2026,0.0,16,Coreia do Sul,Licenciado,8,285677,78,3.9,8914
+T0449,Título 449,Drama,2023,112.0,18,,Licenciado,4,47767,67,,511
+T0032,Título 32,Animação,2023,108.0,Livre,Brasil,Original,4,42619,82,,4493
+T0386,Título 386,Animação,2026,81.0,Livre,Japão,Licenciado,2,197949,59,2.5,7456
+T0498,Título 498,Terror,2002,117.0,12,EUA,Licenciado,2,30849,66,1.8,3661
+T0344,Título 344,Terror,2023,111.0,10,EUA,Licenciado,10,42239,67,3.3,944
+T0205,Título 205,Drama,1997,123.0,12,Reino Unido,Original,6,40032,91,3.4,8823
+T0287,Título 287,Drama,2014,111.0,14,EUA,Licenciado,5,62423,95,3.2,6786
+T0348,Título 348,Comédia,2012,77.0,18,EUA,Licenciado,6,46650,53,3.4,7529
+T0248,Título 248,Ação,2013,100.0,16,EUA,Original,11,235618,68,3.5,1252
+T0165,Título 165,Terror,2001,90.0,14,Brasil,Licenciado,3,51493,80,3.7,2437
+T0291,Título 291,Romance,2011,120.0,12,México,Original,12,148131,77,2.7,1907
+T0504,Título 504,Ação,2019,145.0,16,Reino Unido,Licenciado,1,70678,86,3.3,8659
+T0390,Título 390,Romance,2024,,12,México,Original,4,149390,67,3.4,4522
+T0129,Título 129,Drama,2013,140.0,14,Japão,Licenciado,7,48068,85,3.1,1921
+T0098,Título 98,Drama,2007,128.0,10,EUA,Licenciado,12,82678,96,2.8,1457
+T0124,Título 124,Ação,2006,109.0,14,Brasil,Original,9,78679,79,4.4,822
+T0219,Título 219,Animação,1998,105.0,10,México,Licenciado,7,89094,84,3.6,5432
+T0378,Título 378,Ação,2020,108.0,12,México,Original,8,98405,87,3.8,6561
+T0464,Título 464,Comédia,2013,75.0,10,Brasil,Licenciado,7,9566,61,2.5,2279
+T0289,Título 289,Ação,1998,79.0,14,Reino Unido,Licenciado,4,36623,66,3.0,4063
+T0311,Título 311,Ação,2025,142.0,18,EUA,Licenciado,8,29985,79,3.7,908
+T0099,Título 99,Drama,2018,126.0,14,EUA,Original,6,63133,97,4.1,1730
+T0315,Título 315,Comédia,2024,117.0,10,Espanha,Licenciado,1,36449,93,2.9,3958
+T0187,Título 187,Comédia,2015,114.0,14,EUA,Licenciado,10,43125,103,4.2,1736
+T0331,Título 331,Documentário,2008,118.0,14,Espanha,Original,6,23004,76,4.1,4232
+T0365,Título 365,Documentário,2024,103.0,14,México,Original,3,36543,95,4.2,5318
+T0366,Título 366,AÇÃO,2012,89.0,18,Brasil,Licenciado,1,120884,64,2.2,5942
+T0178,Título 178, Animação ,1999,79.0,10,Japão,Licenciado,8,54987,59,3.8,1406
+T0261,Título 261,Drama,2003,116.0,Livre,EUA,Original,4,45008,106,4.0,783
+T0147,Título 147,Comédia,1997,113.0,12,Japão,Licenciado,7,82890,75,4.2,6490
+T0281,Título 281,Drama,1997,122.0,12,Coreia do Sul,Licenciado,1,28062,78,3.0,3842
+T0400,Título 400,Ação,1998,104.0,12,México,Licenciado,8,67575,78,3.7,2889
+T0335,Título 335,Drama,2006,115.0,12,Brasil,Original,9,72570,101,3.6,2704
+T0323,Título 323,COMÉDIA,2009,73.0,Livre,Japão,Licenciado,1,103192,49,3.6,1539
+T0274,Título 274,Terror,2026,102.0,16,Brasil,Original,9,94896,71,4.6,7652
+T0271,Título 271,Drama,2021,118.0,14,EUA,Original,1,25003,65,4.0,5906
+T0273,Título 273,Drama,2000,144.0,18,EUA,Licenciado,2,25580,120,3.9,2877
+T0511,Título 511,Drama,2018,121.0,18,França,Licenciado,1,33671,105,4.3,6439
+T0109,Título 109,Drama,2023,114.0,16,Espanha,Licenciado,1,65720,99,3.4,6462
+T0305,Título 305,Romance,2002,100.0,16,Brasil,Licenciado,5,49221,80,3.0,3651
+T0191,Título 191,Animação,1997,123.0,Livre,EUA,Licenciado,11,139557,74,3.3,3847
+T0004,Título 4,Documentário,1997,100.0,Livre,México,Licenciado,7,14738,79,3.9,1991
+T0359,Título 359,Ação,2009,127.0,16,Brasil,Licenciado,2,14291,88,3.4,3033
+T0197,Título 197,Terror,2000,88.0,12,Brasil,Licenciado,4,21453,75,3.2,7319
+T0334,Título 334,Romance,1996,149.0,16,EUA,Licenciado,9,71616,89,4.4,8312
+T0083,Título 83,Ficção Científica,2005,95.0,16,Brasil,Licenciado,3,52987,54,2.7,3077
+T0285,Título 285,Terror,2014,109.0,10,Brasil,Original,12,51363,62,4.5,6673
+T0054,Título 54,Documentário,1996,90.0,Livre,Reino Unido,Licenciado,8,55210,66,2.3,7940
+T0447,Título 447,Animação,2015,100.0,10,Reino Unido,Licenciado,11,108950,70,3.2,7171
+T0085,Título 85,Drama,2012,114.0,16,México,Licenciado,1,21708,100,2.9,4775
+T0488,Título 488,Comédia,2008,88.0,12,EUA,Licenciado,2,45287,81,3.2,7745
+T0180,Título 180,Ficção Científica,2025,120.0,18,Brasil,Original,2,50046,104,3.9,1487
+T0139,Título 139,Ficção Científica,1999,111.0,12,Brasil,Licenciado,3,61134,62,3.1,606
+T0451,Título 451,Drama,2023,116.0,14,Brasil,Original,11,24493,97,3.9,4623
+T0148,Título 148,Ação,2002,117.0,Livre,Coreia do Sul,Licenciado,2,104803,75,2.9,762
+T0321,Título 321,Animação,2010,107.0,Livre,México,Original,11,175164,69,4.3,8391
+T0075,Título 75, Drama ,2004,141.0,18,Brasil,Original,12,134374,95,4.8,1847
+T0008,Título 8,Ficção Científica,2010,112.0,10,EUA,Licenciado,9,173032,73,3.9,3140
+T0460,Título 460,Terror,2024,112.0,Livre,Brasil,Original,6,18817,85,3.7,3938
+T0455,Título 455,Drama,2019,124.0,16,França,Licenciado,11,48071,77,3.6,576
+T0357,Título 357,Ficção Científica,2005,135.0,14,Japão,Licenciado,11,24781,101,3.4,1369
+T0024,Título 24,Romance,2020,106.0,12,EUA,Licenciado,11,7993,70,3.3,4801
+T0141,Título 141,Ação,2000,124.0,12,Brasil,Original,10,38267,93,3.4,4259
+T0155,Título 155,Drama,2008,95.0,14,Brasil,Licenciado,10,45966,72,2.6,6030
+T0318,Título 318,Documentário,2013,88.0,12,Coreia do Sul,Licenciado,2,23390,55,4.6,5182
+T0192,Título 192,Comédia,2000,78.0,16,EUA,Licenciado,4,60996,57,3.6,5103
+T0319,Título 319,Comédia,2014,73.0,10,Espanha,Licenciado,2,36424,66,3.2,563
+T0019,Título 19,Romance,2026,116.0,18,Japão,Original,4,56699,70,4.0,927
+T0330,Título 330,Comédia,2007,105.0,14,Reino Unido,Licenciado,6,75371,99,4.1,2814
+T0051,Título 51,Drama,2002,142.0,18,Espanha,Licenciado,5,38454,115,2.9,7489
+T0039,Título 39,Comédia,2021,100.0,Livre,EUA,Licenciado,4,74750,58,3.5,3663
+T0194,Título 194,Romance,2015,130.0,Livre,Reino Unido,Licenciado,10,54024,120,4.2,4952
+T0322,Título 322,Ação,1996,118.0,18,Brasil,Licenciado,8,49661,72,3.7,4078
+T0189,Título 189,Ficção Científica,2003,132.0,Livre,EUA,Licenciado,1,23056,109,4.0,4969
+T0436,Título 436,Drama,2003,107.0,Livre,França,Licenciado,2,33747,59,3.7,4547
+T0268,Título 268,Drama,2025,112.0,14,Reino Unido,Licenciado,7,35604,70,2.3,4942
+T0362,Título 362,Drama,2015,100.0,18,Espanha,Licenciado,1,42650,78,3.4,8150
+T0215,Título 215,Documentário,2012,109.0,Livre,Coreia do Sul,Original,2,24317,87,3.7,3942
+T0006,Título 6,Animação,1995,72.0,10,EUA,Licenciado,2,35418,49,3.3,7806
+T0076,Título 76, Comédia ,2016,102.0,Livre,Reino Unido,Original,2,135841,64,3.3,8902
+T0143,Título 143,Animação,2015,86.0,10,Espanha,Original,4,89010,57,2.7,7936
+T0048,Título 48,Comédia,2004,100.0,12,Japão,Original,11,132998,78,,1750
+T0047,Título 47,COMÉDIA,2014,95.0,16,EUA,Licenciado,2,26795,77,3.1,7386
+T0071,Título 71,Drama,2024,122.0,Livre,Brasil,Licenciado,10,24262,91,2.9,1042
+T0132,Título 132,Animação,2010,93.0,10,Reino Unido,Licenciado,3,42947,78,4.4,3373
+T0080,Título 80,Ficção Científica,2002,122.0,18,Reino Unido,Licenciado,8,60795,104,3.1,989
+T0226,Título 226,Animação,2009,83.0,10,Japão,Licenciado,4,56473,72,3.5,3221
+T0031,Título 31,Ficção Científica,1998,120.0,Livre,Japão,Licenciado,1,61303,75,2.8,5472
+T0012,Título 12,Animação,2008,93.0,10,Brasil,Licenciado,6,64276,85,3.7,1897
+T0409,Título 409,Drama,2011,138.0,Livre,Japão,Licenciado,7,23340,127,3.9,3665
+T0151,Título 151,Romance,1997,108.0,14,Brasil,Original,7,119086,78,3.5,106
+T0230,Título 230,Drama,2011,123.0,14,EUA,Licenciado,4,41195,102,3.2,4933
+T0518,Título 518,Ficção Científica,2014,116.0,12,Coreia do Sul,Licenciado,7,68932,69,3.3,8873
+T0297,Título 297,Animação,2010,62.0,Livre,Brasil,Licenciado,9,20850,47,3.2,6645
+T0116,Título 116,Romance,2020,113.0,18,Brasil,Original,6,15039,100,3.1,530
+T0026,Título 26,Drama,2022,137.0,12,Brasil,Licenciado,1,96883,77,3.3,5291
+T0418,Título 418,Ficção Científica,2023,126.0,Livre,EUA,Original,3,27118,71,4.5,4334
+T0196,Título 196,Drama,2020,,14,França,Original,10,47978,85,3.0,2285
+T0225,Título 225,Comédia,2026,107.0,18,EUA,Licenciado,3,168944,82,4.1,1653
+T0307,Título 307,Comédia,2004,111.0,12,Coreia do Sul,Licenciado,2,125560,80,2.4,5435
+T0471,Título 471,Ação,2009,110.0,14,Brasil,Licenciado,11,64691,87,3.3,6470
+T0066,Título 66,Terror,2000,93.0,16,Brasil,Licenciado,1,35560,83,2.8,8632
+T0292,Título 292,Drama,2020,93.0,12,EUA,Original,12,101809,71,4.4,1104
+T0480,Título 480,Ação,2016,125.0,18,EUA,Original,4,94742,96,,4080
+T0270,Título 270,Drama,2018,108.0,12,México,Licenciado,1,42335,64,3.5,4059
+T0070,Título 70,Ação,2003,98.0,14,EUA,Original,4,98073,81,3.5,6445
+T0094,Título 94,Comédia,2019,114.0,12,Reino Unido,Licenciado,9,61592,106,3.8,849
+T0069,Título 69,Drama,2026,93.0,14,Brasil,Original,6,144087,56,,6767
+T0022,Título 22,Comédia,2002,63.0,10,EUA,Licenciado,10,39000,40,3.0,8193
+T0078,Título 78,Documentário,2021,95.0,16,Espanha,Licenciado,9,10831,70,3.8,8524
+T0339,Título 339,Drama,2011,110.0,14,EUA,Licenciado,3,63526,87,4.2,1410
+T0327,Título 327,Ficção Científica,2019,103.0,12,Brasil,Licenciado,1,15942,66,3.2,2670
+T0237,Título 237,Ação,2014,97.0,16,EUA,Licenciado,10,320178,87,3.2,7396
+T0437,Título 437,Drama,2008,124.0,Livre,Japão,Licenciado,3,14139,84,5.0,746
+T0126,Título 126,Ação,2001,99.0,12,Japão,Licenciado,11,102298,66,3.4,3991
+T0229,Título 229,Terror,2000,97.0,16,Espanha,Licenciado,9,39005,79,3.6,1931
+T0450,Título 450,Terror,1997,119.0,16,México,Original,5,167831,81,2.8,3471
+T0043,Título 43,Documentário,2008,97.0,Livre,Brasil,Licenciado,1,22839,89,3.6,3264
+T0005,Título 5,Drama,2017,124.0,Livre,EUA,Original,4,21498,72,3.6,7788
+T0484,Título 484,Comédia,1997,103.0,16,Reino Unido,Original,9,11430,76,4.5,4733
+T0065,Título 65,Terror,2018,95.0,18,EUA,Licenciado,11,126167,89,2.3,3037
+T0370,Título 370,ROMANCE,2009,106.0,18,Reino Unido,Licenciado,1,15229,71,3.7,2780
+T0110,Título 110,Romance,1996,108.0,14,Coreia do Sul,Licenciado,7,48207,99,3.9,1804
+T0256,Título 256,Ficção Científica,2002,136.0,12,EUA,Licenciado,4,44924,97,3.4,2203
+T0495,Título 495,Ficção Científica,2021,101.0,Livre,México,Licenciado,11,10222,72,3.2,6429
+T0206,Título 206,Comédia,2002,112.0,14,Brasil,Original,3,66806,77,4.3,1772
+T0148,Título 148,Ação,2002,117.0,Livre,Coreia do Sul,Licenciado,2,104803,75,2.9,762
+T0007,Título 7,FICÇÃO CIENTÍFICA,2013,143.0,18,Japão,Licenciado,8,69432,125,4.1,1607
+T0433,Título 433,Documentário,2008,62.0,14,Espanha,Original,9,64050,46,2.9,3120
+T0465,Título 465,Terror,2002,68.0,10,EUA,Original,12,120556,39,3.5,4440
+T0340,Título 340,Animação,2022,75.0,10,México,Licenciado,6,19668,43,3.0,696
+T0407,Título 407,Comédia,1995,134.0,16,França,Original,11,59614,97,3.3,5376
+T0260,Título 260,Terror,2016,95.0,Livre,França,Licenciado,1,36317,87,2.5,3325
+T0283,Título 283,Comédia,2002,98.0,12,,Licenciado,6,86126,84,3.3,4393
+T0123,Título 123,Drama,1999,116.0,14,México,Original,12,51590,77,2.8,3373
+T0079,Título 79,Terror,2008,97.0,Livre,Brasil,Licenciado,1,17188,86,3.1,6022
+T0466,Título 466,Documentário,2004,90.0,Livre,Japão,Licenciado,6,26139,81,3.8,4858
+T0420,Título 420,Animação,2015,95.0,10,EUA,Original,5,31591,84,,7193
+T0152,Título 152,ROMANCE,2019,106.0,14,EUA,Licenciado,10,71330,69,,2169
+T0324,Título 324,Ação,2006,111.0,14,Coreia do Sul,Licenciado,8,37889,79,4.0,3350
+T0164,Título 164,Drama,2004,111.0,14,Japão,Licenciado,1,45670,76,3.2,6456
+T0516,Título 516,Drama,2011,98.0,12,Brasil,Licenciado,12,81497,78,3.2,5521
+T0266,Título 266,Drama,2020,143.0,18,EUA,Licenciado,4,51240,98,3.5,6034
+T0469,Título 469,Drama,2004,82.0,Livre,EUA,Licenciado,3,26728,74,2.8,4266
+T0363,Título 363,Drama,2006,139.0,10,Reino Unido,Licenciado,12,21023,100,3.8,3981
+T0383,Título 383,Ficção Científica,1999,103.0,Livre,EUA,Original,3,91480,58,4.0,2859
+T0302,Título 302,Drama,2019,102.0,16,EUA,Licenciado,10,61906,90,3.3,1661
+T0279,Título 279,Romance,2016,119.0,18,Japão,Licenciado,11,41809,82,,1102
+T0144,Título 144,Terror,2007,112.0,Livre,EUA,Original,7,72585,96,3.9,8817
+T0333,Título 333,Documentário,2022,,16,EUA,Licenciado,8,14315,77,2.7,7929
+T0478,Título 478,Terror,2017,98.0,Livre,EUA,Original,8,84176,67,2.8,676
+T0200,Título 200,Comédia,2024,88.0,14,EUA,Licenciado,2,77733,63,3.5,826
+T0042,Título 42,Romance,2025,97.0,18,Japão,Original,8,80102,73,3.1,875
+T0326,Título 326,Documentário,2022,62.0,14,França,Licenciado,6,23293,59,3.4,2496
+T0452,Título 452,Romance,2019,143.0,14,Reino Unido,Original,1,50935,114,2.8,4290
+T0377,Título 377,Animação,2021,62.0,Livre,Japão,Original,10,78629,51,2.9,489
+T0232,Título 232,Ação,2018,113.0,16,Japão,Licenciado,11,51285,96,2.9,1151
+T0246,Título 246,Romance,2011,121.0,16,Espanha,Original,10,71969,67,,6791
+T0314,Título 314,Comédia,2002,74.0,Livre,Coreia do Sul,Licenciado,1,50107,56,2.9,3683
+T0427,Título 427,Comédia,2017,83.0,16,Coreia do Sul,Licenciado,10,69261,75,3.3,488
+T0485,Título 485,Drama,2019,121.0,16,México,Licenciado,4,44682,75,3.2,5758
+T0472,Título 472,Ação,2014,147.0,12,Coreia do Sul,Licenciado,4,151901,121,2.5,5244
+T0264,Título 264,Drama,2001,128.0,16,Coreia do Sul,Licenciado,2,23476,79,3.9,8548
+T0030,Título 30,Documentário,2022,80.0,12,Espanha,Licenciado,5,16375,48,3.8,362
+T0239,Título 239,Drama,2008,,10,Brasil,Original,2,63930,76,4.6,4811
+T0251,Título 251,Documentário,2021,78.0,18,EUA,Original,2,66674,62,4.1,6766
+T0163,Título 163,Comédia,2002,127.0,18,França,Original,2,71084,100,2.9,5827
+T0150,Título 150,Drama,2018,129.0,18,Brasil,Licenciado,12,22548,104,2.9,2939
+T0428,Título 428,Romance,2006,92.0,18,EUA,Licenciado,4,29145,68,3.1,3869
+T0233,Título 233,Animação,1996,101.0,10,,Original,12,67081,65,3.7,595
+T0095,Título 95,COMÉDIA,2014,118.0,16,Japão,Original,3,88412,85,3.3,3833
+T0292,Título 292,Drama,2020,93.0,12,EUA,Original,12,101809,71,4.4,1104
+T0222,Título 222,AÇÃO,2025,125.0,Livre,EUA,Original,2,78746,71,3.7,8150
+T0086,Título 86,Drama,2003,108.0,16,Brasil,Licenciado,3,37931,91,2.8,1202
+T0188,Título 188,Drama,2007,114.0,16,Brasil,Licenciado,4,18718,68,3.4,8370
+T0090,Título 90,Ação,2008,103.0,16,Brasil,Licenciado,8,54533,81,3.2,2493
+T0360,Título 360,Terror,2017,90.0,16,EUA,Licenciado,9,37287,75,2.5,6193
+T0035,Título 35,Ação,1999,124.0,16,EUA,Original,6,140452,114,4.7,4058
+T0218,Título 218,Drama,1999,125.0,16,Reino Unido,Licenciado,2,30760,105,4.3,5979
+T0073,Título 73,Romance,2019,151.0,14,EUA,Licenciado,2,24383,100,3.7,456
+T0306,Título 306,Ação,2014,94.0,18,Brasil,Original,7,29449,75,3.4,5838
+T0221,Título 221,Comédia,2000,106.0,12,Brasil,Original,1,50562,95,2.8,5842
+T0343,Título 343,Ficção Científica,2018,108.0,16,EUA,Licenciado,5,68311,72,4.1,4317
+T0425,Título 425,Terror,2008,108.0,18,EUA,Licenciado,7,20824,74,4.7,7041
+T0111,Título 111,Ação,2001,114.0,14,Brasil,Licenciado,8,28577,90,3.5,5222
+T0013,Título 13,Documentário,2009,84.0,14,EUA,Licenciado,3,8353,58,2.6,2861
+T0199,Título 199,Drama,2007,116.0,10,EUA,Licenciado,3,8747,107,3.3,8672
+T0214,Título 214,Ficção Científica,2014,101.0,12,Reino Unido,Licenciado,2,37739,66,3.4,8524
+T0496,Título 496,AÇÃO,2018,104.0,16,Brasil,Original,11,58780,76,3.8,213
+T0235,Título 235,Animação,2000,117.0,10,Brasil,Licenciado,9,33340,75,3.3,5922
+T0473,Título 473, Drama ,1999,95.0,14,Brasil,Licenciado,3,106314,57,3.5,518
+T0438,Título 438,Ação,1999,91.0,14,,Licenciado,2,27684,72,3.1,7709
+T0442,Título 442,Drama,2021,155.0,16,Coreia do Sul,Licenciado,9,74873,144,4.3,7169
+T0097,Título 97,Comédia,2013,108.0,10,EUA,Licenciado,7,30059,70,2.5,5987
+T0355,Título 355,Ação,2008,109.0,18,Japão,Licenciado,6,85238,103,3.1,1960
+T0298,Título 298,Ficção Científica,2023,130.0,14,EUA,Licenciado,9,141799,97,3.9,6269
+T0064,Título 64,Ficção Científica,2001,143.0,12,Espanha,Licenciado,1,46719,112,2.7,3851
+T0223,Título 223,Documentário,1998,79.0,Livre,Reino Unido,Licenciado,6,24085,62,4.4,3532
+T0096,Título 96,Terror,2019,114.0,18,EUA,Licenciado,9,10816,63,3.8,4501
+T0014,Título 14,Romance,2013,101.0,18,Coreia do Sul,Licenciado,11,47462,65,3.2,5058
+T0328,Título 328,Ação,1995,127.0,12,,Licenciado,2,122930,112,,6574
+T0018,Título 18,Drama,2021,125.0,14,Brasil,Original,1,84493,71,3.9,7464
+T0412,Título 412,Documentário,2013,124.0,18,Brasil,Licenciado,12,29239,77,3.8,8968
+T0247,Título 247,Terror,2011,,18,EUA,Original,8,19761,84,4.0,6270
+T0440,Título 440,Terror,2002,,10,Reino Unido,Licenciado,7,35101,63,3.6,6395
+T0509,Título 509,Ação,1997,81.0,12,Brasil,Licenciado,4,131914,51,3.2,2309
+T0208,Título 208,Documentário,1996,85.0,14,EUA,Original,8,27709,63,3.7,2861
+T0091,Título 91,Drama,2017,138.0,18,Brasil,Licenciado,4,25650,104,2.5,8390
+T0308,Título 308,TERROR,2016,85.0,16,Japão,Original,4,63806,58,3.8,3800
+T0487,Título 487,Ação,1996,113.0,12,Brasil,Licenciado,5,68181,65,2.6,4756
+T0345,Título 345,Ficção Científica,2004,-5.0,14,EUA,Original,12,28752,108,4.2,6721
+T0374,Título 374,Comédia,2001,,Livre,EUA,Original,12,49746,72,4.0,895
+T0392,Título 392,Drama,2005,128.0,10,Brasil,Licenciado,1,26715,102,2.8,6920
+T0410,Título 410,Animação,2021,114.0,Livre,Coreia do Sul,Licenciado,3,29691,107,3.6,3491
+T0040,Título 40,Documentário,2014,76.0,Livre,Reino Unido,Licenciado,10,13216,70,3.6,4499
+T0087,Título 87,Documentário,1995,88.0,16,Brasil,Licenciado,7,32577,63,3.9,1199
+T0182,Título 182,Romance,2007,101.0,18,EUA,Licenciado,9,22806,67,3.2,5525
+T0388,Título 388,Animação,2023,83.0,Livre,México,Original,2,82784,55,3.1,6946
+T0499,Título 499,Comédia,2022,103.0,10,Brasil,Original,5,116832,69,3.2,3612
+T0146,Título 146,COMÉDIA,2024,101.0,18,EUA,Licenciado,2,32251,60,3.7,3830
+T0159,Título 159,Documentário,2000,64.0,16,EUA,Original,7,21710,45,4.5,6475
+T0457,Título 457,Animação,2009,80.0,Livre,Brasil,Licenciado,1,69849,50,3.2,925
+T0416,Título 416,Comédia,2015,95.0,16,EUA,Original,1,83453,71,4.1,4688
+T0417,Título 417,Drama,2008,115.0,18,Brasil,Licenciado,1,29729,66,,7259
+T0397,Título 397,Romance,1999,101.0,16,EUA,Original,2,64636,80,3.9,3213
+T0201,Título 201,Ficção Científica,2014,109.0,12,EUA,Licenciado,10,33425,77,,2945
+T0382,Título 382,Animação,2013,112.0,Livre,,Original,1,125108,75,4.4,4686
+T0293,Título 293,Animação,2014,81.0,Livre,Brasil,Licenciado,4,12310,51,3.8,1256
+T0349,Título 349,Terror,2008,102.0,18,Brasil,Original,2,21183,67,3.3,3953
+T0072,Título 72,Ação,2024,134.0,10,França,Licenciado,12,34586,75,3.3,657
+T0432,Título 432,Ficção Científica,2000,999.0,14,México,Original,5,69951,66,,4603
+T0470,Título 470,Ação,2014,110.0,Livre,EUA,Licenciado,9,34520,86,3.6,4286
+T0413,Título 413,Drama,1997,134.0,16,EUA,Licenciado,6,17609,85,3.5,5518
+T0444,Título 444,Drama,2005,,18,Coreia do Sul,Original,10,52248,81,3.3,3538
+T0481,Título 481,Ação,2012,100.0,16,EUA,Original,9,68278,65,4.6,2106
+T0107,Título 107,Ação,2006,109.0,16,Reino Unido,Licenciado,9,186348,68,2.8,8919
+T0352,Título 352,Drama,2002,112.0,16,EUA,Original,12,189138,77,3.7,2004
+T0439,Título 439,Ficção Científica,2019,143.0,12,Brasil,Licenciado,9,53441,105,2.6,6837
+T0134,Título 134,Comédia,2022,97.0,12,Espanha,Original,1,149268,58,,683
+T0061,Título 61,Documentário,1995,87.0,10,EUA,Licenciado,6,19164,59,3.7,7714
+T0426,Título 426,Ficção Científica,2009,116.0,10,EUA,Original,11,38198,103,3.5,5656
+T0027,Título 27,Ação,2019,116.0,12,México,Licenciado,1,53118,84,3.4,2149
+T0394,Título 394,Documentário,2000,97.0,16,Japão,Licenciado,6,28108,90,3.1,2440
+T0101,Título 101,Romance,2021,117.0,14,Brasil,Licenciado,5,140221,98,3.7,664
+T0020,Título 20,TERROR,1998,62.0,16,Brasil,Licenciado,9,23905,50,3.0,1284
+T0435,Título 435,Drama,2020,,Livre,EUA,Licenciado,5,36470,78,2.5,1158
+T0519,Título 519,Drama,2026,115.0,Livre,EUA,Licenciado,7,41212,83,,8405
+T0265,Título 265,Animação,2005,101.0,Livre,EUA,Licenciado,10,11928,68,3.5,1660
+T0277,Título 277,Comédia,2006,63.0,18,Brasil,Original,1,233422,39,3.7,2823
+T0009,Título 9,Drama,2009,92.0,14,Brasil,Licenciado,9,41646,73,3.2,2476
+T0364,Título 364,Drama,2018,138.0,10,EUA,Licenciado,1,51769,79,3.8,2683
+T0310,Título 310,Drama,2021,127.0,12,,Original,2,31578,71,3.4,1606
+T0284,Título 284,Comédia,1998,130.0,12,EUA,Licenciado,3,63026,80,4.2,8702
+T0430,Título 430,Ficção Científica,2009,124.0,16,Japão,Licenciado,7,94717,82,4.3,4612
+T0274,Título 274,Terror,2026,102.0,16,Brasil,Original,9,94896,71,4.6,7652
+T0093,Título 93,Ação,2019,121.0,16,Coreia do Sul,Licenciado,8,38401,91,3.6,3049
+T0253,Título 253,Ação,2025,112.0,12,Brasil,Licenciado,7,31237,76,3.8,4727
+T0033,Título 33,Comédia,2000,89.0,14,EUA,Original,8,50138,62,3.4,662
+T0136,Título 136,Drama,2015,146.0,14,Reino Unido,Licenciado,7,112585,136,3.3,2012
+T0023,Título 23,Animação,2001,93.0,Livre,França,Licenciado,7,73513,80,,5882
+T0063,Título 63,Terror,2016,103.0,12,Brasil,Original,1,18950,94,3.3,1063
+T0149,Título 149,Ação,2026,104.0,18,EUA,Original,7,119446,76,3.8,7568
+T0216,Título 216,Documentário,2019,87.0,14,EUA,Licenciado,7,65888,53,2.7,5881
+T0462,Título 462,Drama,2004,97.0,12,México,Licenciado,5,56321,68,3.7,3764
+T0330,Título 330,Comédia,2007,105.0,14,Reino Unido,Licenciado,6,75371,99,4.1,2814
+T0258,Título 258,Drama,2018,131.0,12,França,Original,6,17717,83,4.7,2415
+T0053,Título 53,Ficção Científica,2018,127.0,10,EUA,Licenciado,2,30633,70,,1949
+T0463,Título 463,Animação,2026,70.0,Livre,Coreia do Sul,Licenciado,7,46746,39,3.0,8871
+T0174,Título 174,Animação,2003,98.0,10,Espanha,Licenciado,9,16274,64,3.8,1689
+T0036,Título 36,Drama,2007,103.0,16,Reino Unido,Original,12,39405,79,4.1,3110
+T0179,Título 179, Romance ,1995,116.0,14,França,Licenciado,9,66765,105,3.8,3698
+T0168,Título 168,Ficção Científica,2024,118.0,Livre,EUA,Licenciado,2,37597,98,3.7,7672
+T0227,Título 227, Drama ,1996,100.0,14,Brasil,Licenciado,3,9635,79,3.6,6957
+T0121,Título 121,Terror,2005,92.0,16,México,Licenciado,12,136047,83,4.1,8708
+T0476,Título 476,Comédia,1999,105.0,12,Japão,Licenciado,8,77437,99,4.1,8172
+T0276,Título 276,Ação,2006,132.0,18,Coreia do Sul,Licenciado,1,39881,84,3.4,2665
+T0045,Título 45,Romance,2026,113.0,Livre,Espanha,Licenciado,1,28421,82,3.8,8348
+T0301,Título 301,FICÇÃO CIENTÍFICA,2002,80.0,18,EUA,Original,7,43720,73,4.0,7944
+T0325,Título 325,Romance,2021,118.0,12,Brasil,Original,2,59267,77,3.3,3039
+T0077,Título 77,Comédia,2026,96.0,10,Brasil,Licenciado,1,63318,60,3.3,1228
+T0209,Título 209,Drama,2022,107.0,18,EUA,Licenciado,5,15610,90,3.6,3841
+T0369,Título 369,Comédia,1998,72.0,Livre,Brasil,Original,4,62296,67,2.9,4258
+T0395,Título 395,Drama,2004,95.0,14,EUA,Licenciado,10,29438,57,2.9,7816
+T0213,Título 213,Drama,1998,82.0,10,Brasil,Original,3,78914,71,3.2,2315
+T0268,Título 268,Drama,2025,112.0,14,Reino Unido,Licenciado,7,35604,70,2.3,4942
+T0312,Título 312,Ação,1995,110.0,12,EUA,Licenciado,8,25984,98,3.2,300
+T0217,Título 217,Drama,2014,139.0,16,Coreia do Sul,Original,5,53774,97,3.3,6291
+T0507,Título 507,Comédia,2012,,12,EUA,Licenciado,7,36581,65,4.0,2736
+T0010,Título 10,Ação,2010,96.0,12,Brasil,Licenciado,12,32963,69,2.9,8309
+T0494,Título 494,Comédia,2009,109.0,12,EUA,Licenciado,1,28100,100,3.0,2269
+T0477,Título 477,Ação,2005,122.0,16,Coreia do Sul,Licenciado,11,24543,89,4.4,370
+T0286,Título 286,Ação,2008,116.0,Livre,EUA,Original,10,72077,84,3.9,6344
+T0296,Título 296,Romance,2026,107.0,16,EUA,Licenciado,8,25694,71,4.2,2560
+T0105,Título 105,Ficção Científica,2013,133.0,14,EUA,Licenciado,9,35410,95,3.5,5173
+T0313,Título 313,Comédia,2009,104.0,14,,Licenciado,6,55966,59,3.5,7335
+T0489,Título 489,Terror,2008,79.0,16,Brasil,Licenciado,5,102130,46,2.1,2876
+T0278,Título 278,AÇÃO,2015,81.0,10,Espanha,Original,6,96694,60,4.7,8582
+T0092,Título 92,Documentário,2003,113.0,14,França,Licenciado,12,12665,93,3.4,3129
+T0183,Título 183,Ação,2024,119.0,18,Brasil,Original,4,58763,74,3.0,2604
+T0316,Título 316,Comédia,2017,86.0,16,México,Licenciado,4,26210,54,3.9,5856
+T0514,Título 514,Comédia,2010,93.0,16,Reino Unido,Licenciado,11,38814,66,4.0,5017
+T0173,Título 173,Comédia,2014,100.0,10,EUA,Original,3,130148,73,3.4,5118
+T0233,Título 233,Animação,1996,101.0,10,,Original,12,67081,65,3.7,595
+T0347,Título 347,Animação,2012,101.0,Livre,EUA,Licenciado,11,18832,81,3.7,5190
+T0037,Título 37,DRAMA,2018,134.0,10,Japão,Original,1,38767,96,3.0,2638
+T0157,Título 157,Comédia,1999,92.0,16,EUA,Licenciado,9,70742,59,3.6,7626
+T0003,Título 3,Romance,2019,100.0,16,EUA,Original,4,50569,66,3.4,4423
+T0243,Título 243,Comédia,2004,69.0,10,Japão,Original,4,55398,51,3.1,8061
+T0309,Título 309, Comédia ,2024,104.0,16,México,Licenciado,12,103869,82,4.0,8995
+T0290,Título 290,Drama,2004,122.0,14,Brasil,Licenciado,2,20297,87,3.1,5291
+T0446,Título 446,Documentário,2016,83.0,16,Reino Unido,Licenciado,8,15783,70,3.9,4779
+T0049,Título 49,Documentário,2001,127.0,Livre,Japão,Licenciado,4,15203,81,3.3,2943
+T0415,Título 415,DRAMA,1996,118.0,14,EUA,Licenciado,9,11032,106,3.9,406
+T0422,Título 422,Drama,2011,131.0,12,EUA,Licenciado,5,26354,102,3.6,8181
+T0142,Título 142,Ação,2008,121.0,16,Coreia do Sul,Licenciado,5,34501,109,3.4,8966
+T0224,Título 224,Animação,2018,101.0,10,Brasil,Original,12,80902,95,3.5,4617
+T0353,Título 353,Terror,2020,88.0,Livre,Espanha,Licenciado,6,63413,64,3.1,1834
+T0184,Título 184,COMÉDIA,2002,108.0,16,Brasil,Licenciado,5,29814,97,2.8,2403
+T0332,Título 332,Drama,2025,125.0,14,Brasil,Original,5,54533,90,3.0,4879
+T0500,Título 500,Ação,2021,110.0,10,EUA,Licenciado,7,57045,66,3.5,4846
+T0479,Título 479,Terror,2014,101.0,18,EUA,Licenciado,2,24545,86,3.0,6126
+T0161,Título 161,Drama,2007,104.0,Livre,México,Original,11,38340,63,4.4,1222
+T0337,Título 337,Drama,2012,125.0,18,EUA,Licenciado,7,90664,96,,240
+T0401,Título 401,Comédia,2007,109.0,16,EUA,Original,3,82902,87,3.6,4711
+T0220,Título 220,Ação,2019,99.0,14,Japão,Licenciado,2,33825,62,2.6,4341
+T0100,Título 100,Animação,2021,74.0,Livre,Brasil,Original,9,29585,57,4.4,3911
+T0381,Título 381,Terror,2026,98.0,16,Reino Unido,Licenciado,6,26331,76,4.6,4424
+T0236,Título 236,Ficção Científica,2018,140.0,Livre,Japão,Original,12,37503,90,4.0,2847
+T0459,Título 459,Ficção Científica,2015,127.0,14,França,Licenciado,3,51985,95,3.9,7082
+T0174,Título 174,Animação,2003,98.0,10,Espanha,Licenciado,9,16274,64,3.8,1689
+T0118,Título 118,Documentário,1997,76.0,Livre,EUA,Licenciado,3,14820,42,3.7,1289
+T0342,Título 342,Animação,2018,97.0,10,México,Licenciado,12,25271,60,3.3,1636
+T0002,Título 2,Ação,2009,124.0,18,EUA,Licenciado,3,96575,95,3.2,3897
+T0114,Título 114,Terror,2011,102.0,12,EUA,Licenciado,4,45192,86,3.1,1852
+T0034,Título 34,Comédia,2005,111.0,Livre,EUA,Licenciado,3,94702,82,3.8,2401
+T0175,Título 175,Drama,1998,125.0,10,EUA,Licenciado,12,78476,103,4.0,629
+T0254,Título 254,Comédia,2024,126.0,18,EUA,Licenciado,7,52748,113,3.5,2367
+T0497,Título 497,Ação,2019,103.0,12,Brasil,Licenciado,1,82366,72,3.9,8902
+T0456,Título 456,Drama,2001,133.0,18,EUA,Licenciado,1,20662,76,3.8,319
+T0441,Título 441,Romance,2020,111.0,16,Brasil,Licenciado,6,35683,105,3.0,1582
+T0185,Título 185,Ficção Científica,2007,118.0,14,França,Original,8,81338,98,3.5,8961
+T0166,Título 166,Comédia,2020,80.0,12,Brasil,Licenciado,1,33055,71,3.6,3239
+T0448,Título 448,Terror,2022,94.0,16,Coreia do Sul,Original,10,98649,80,3.1,340
+T0373,Título 373,Comédia,2004,101.0,18,EUA,Original,10,317840,69,3.3,6090
+T0275,Título 275,Documentário,2007,85.0,18,Brasil,Original,4,29059,67,3.9,1696
+T0490,Título 490,Terror,1997,90.0,16,EUA,Licenciado,6,45960,52,2.5,3591
+T0193,Título 193,Drama,2020,103.0,12,Brasil,Licenciado,7,31820,73,3.2,2308
+T0001,Título 1,Ficção Científica,2006,125.0,Livre,Brasil,Licenciado,9,35346,91,2.9,6966
+T0055,Título 55,Documentário,2015,95.0,14,Reino Unido,Licenciado,4,27178,52,,2924
+T0376,Título 376,Drama,2023,138.0,14,Brasil,Licenciado,7,28411,107,3.2,6419
+T0029,Título 29,Drama,2016,126.0,10,Coreia do Sul,Licenciado,1,56112,113,3.3,6340
+T0501,Título 501,Documentário,2009,96.0,14,Japão,Licenciado,9,52157,57,3.5,5767
+T0207,Título 207,Drama,2011,110.0,14,EUA,Original,4,77171,70,3.9,3768
+T0384,Título 384,Ação,1999,118.0,12,Brasil,Licenciado,9,51800,94,3.4,2921
+T0406,Título 406,Romance,1997,99.0,10,EUA,Original,11,66140,56,3.7,7191
+T0050,Título 50,Drama,2000,96.0,14,México,Licenciado,3,49507,80,3.0,5490
+T0351,Título 351,Terror,2020,103.0,10,Reino Unido,Licenciado,2,47834,69,2.6,1395
+T0021,Título 21, Ficção Científica ,2017,114.0,16,Reino Unido,Licenciado,7,133995,72,,892
+T0177,Título 177,Ação,2003,127.0,14,EUA,Licenciado,12,41802,81,3.9,7185
+T0336,Título 336,Terror,2018,83.0,16,EUA,Licenciado,7,47522,55,2.7,4871
+T0380,Título 380,Documentário,2006,62.0,10,EUA,Licenciado,4,46211,55,3.7,8241
+T0172,Título 172,Ação,2003,101.0,Livre,,Licenciado,5,32469,67,3.3,4864
+T0508,Título 508,Romance,2010,120.0,16,Espanha,Licenciado,6,56760,66,3.0,8961
+T0153,Título 153,Drama,2026,142.0,10,Japão,Licenciado,4,57512,118,3.6,2211
+T0414,Título 414,Romance,2019,122.0,16,EUA,Licenciado,4,25600,90,3.8,1406
+T0317,Título 317,Comédia,2005,89.0,12,EUA,Licenciado,2,22525,81,3.3,3941
+T0259,Título 259,Drama,2004,111.0,16,,Licenciado,9,78674,97,3.8,3044
+T0475,Título 475, Comédia ,2024,125.0,18,Coreia do Sul,Licenciado,4,63561,113,2.9,3719
+T0338,Título 338,Documentário,2003,95.0,10,EUA,Licenciado,6,48193,73,2.7,5568
+T0505,Título 505,Ação,2025,115.0,12,EUA,Licenciado,8,128454,85,3.1,1835
+T0399,Título 399,Ação,2000,105.0,16,Brasil,Licenciado,7,50879,60,3.3,8665
+T0424,Título 424,Drama,2017,128.0,16,EUA,Licenciado,7,62927,118,3.8,6591
+T0481,Título 481,Ação,2012,100.0,16,EUA,Original,9,68278,65,4.6,2106
+T0423,Título 423,Drama,2025,133.0,16,Reino Unido,Original,5,157378,90,3.4,5755
+T0120,Título 120,Terror,2007,93.0,10,Espanha,Licenciado,1,52737,57,3.4,4461
+T0257,Título 257,Ficção Científica,2019,122.0,16,Brasil,Licenciado,12,38002,90,,3103
+T0250,Título 250,Ação,2007,101.0,12,EUA,Licenciado,6,130549,81,3.6,8324
